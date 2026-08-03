@@ -1,0 +1,1 @@
+UPDATE plans SET display_features = '["Up to 10 uploads per month","Up to 30 flashcards per session","Smart spaced repetition","WhatsApp quizzes included","Email support"]'::jsonb WHERE display_name = 'Starter';

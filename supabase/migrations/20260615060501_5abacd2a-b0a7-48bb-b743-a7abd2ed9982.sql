@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS idx_otps_phone_purpose_active ON public.whatsapp_otps (phone_number, purpose, created_at DESC) WHERE consumed = false;

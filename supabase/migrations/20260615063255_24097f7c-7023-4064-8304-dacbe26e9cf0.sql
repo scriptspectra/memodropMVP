@@ -1,0 +1,1 @@
+GRANT ALL ON public.whatsapp_otps TO service_role;
